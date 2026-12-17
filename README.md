@@ -54,7 +54,7 @@ Example: A = 7, B = 2, select `11` gives `Q = 3` (`Q3Q2Q1Q0 = 0011`) and `R = 1`
 |---|---|---|
 | Addition | 100 / 100 | |
 | Subtraction | 100 / 100 | Negative results are 5-bit two's complement |
-| Multiplication | **100 / 100** | |
+| Multiplication | 100 / 100 | |
 | Division | 90 / 90 | `B = 0` excluded (undefined) |
 
 These results come from evaluating the gate netlist stored in `calculator.slx`. Re-run `verify_calculator` in Simulink to confirm them on your machine.
