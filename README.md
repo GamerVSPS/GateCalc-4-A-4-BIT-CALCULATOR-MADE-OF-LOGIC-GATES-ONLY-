@@ -1,5 +1,3 @@
-# TEXT-TO-MORSE-CODE-CONVERTER-USING-ESP32
-
 # GateCalc-4: Gate-Level 4-Bit Calculator in Simulink
 
 A 4-bit calculator that performs **addition, subtraction, multiplication and division** and is built **only from logic gates** (AND, OR, XOR, NOT) in MATLAB Simulink. There are no Add, Product or Divide blocks anywhere in the design.
@@ -67,3 +65,40 @@ These results come from evaluating the gate netlist stored in `calculator.slx`. 
 - **Divider output when idle.** When another operation is selected, `Q` reads 15 because the idle divider sees `B = 0`. The other three units correctly read 0 when idle.
 - Only one key per operand may be active. The OR-based encoder does not handle simultaneous keys.
 - Inputs are Constant blocks rather than switches, and outputs are raw binary.
+
+## Circuit diagrams
+
+### Top level
+<p align="center">
+  <img src="Screenshot 2026-12-17 090859.png" alt="Top-level Simulink model" width="500">
+</p>
+
+### Keypad to BCD encoder
+<p align="center">
+  <img src="Screenshot 2026-12-17 090116.png" alt="BCD encoder built from OR gates" width="600">
+</p>
+
+### Operand routing (demux)
+<p align="center">
+  <img src="Screenshot 2026-12-17 090206.png" alt="1-to-4 demux built from AND and NOT gates" width="400">
+</p>
+
+### Adder
+<p align="center">
+  <img src="Screenshot 2026-12-17 090320.png" alt="4-bit ripple-carry adder" width="900">
+</p>
+
+### Subtractor
+<p align="center">
+  <img src="Screenshot 2026-12-17 090606.png" alt="4-bit subtractor" width="900">
+</p>
+
+### Multiplier
+<p align="center">
+  <img src="Screenshot 2026-12-17 090724.png" alt="4x4 multiplier" width="900">
+</p>
+
+### Divider
+<p align="center">
+  <img src="Screenshot 2026-12-17 090830.png" alt="4-bit array divider" width="900">
+</p>
